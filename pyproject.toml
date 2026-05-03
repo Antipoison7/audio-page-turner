@@ -1,0 +1,16 @@
+[project]
+name = "auto-page-turner"
+version = "0.1.0"
+description = "A sheet music page turner written in python using pygame that allows you to customise and synchronise your page turning to audio files"
+readme = "README.md"
+requires-python = ">=3.13"
+dependencies = [
+    "pygame>=2.6.1",
+    "pymupdf>=1.27.2.3",
+    "ruff>=0.15.12",
+]
+
+[dependency-groups]
+dev = [
+    "pyinstaller>=6.20.0",
+]
